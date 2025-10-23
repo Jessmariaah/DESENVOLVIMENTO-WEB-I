@@ -1,0 +1,160 @@
+body{
+    width: 100vw; /*Aqui configuramos a largura em 100% da tela visível.*/
+    height: 100vh; /*Aqui configuramos a altura em 100% da tela visível.*/
+    display: flex; /*Aqui definimos que os elemento do body podem ficar em diferentes posições*/
+    justify-content: center;/*Aqui estamos alinhando horizontalemte no centro os elementos do body.*/
+    align-items: center; /*Aqui estamos alinhando verticalmente no centro os elementos do body.*/
+    background-color: #FFFFFF; /*Aqui definimos o fundo na cor branco.*/
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; /*Aqui definimos as possíveis fontes 
+    para o navegador interpretar.*/
+}
+
+.container {
+    width: 80vw; /*Aqui definimos a largura em 80% da tela visível.*/
+    height: 80vh; /*Aqui definimos a altura em 80% da tela visível.*/
+    display: flex; /*Aqui definimos que os elementos do body podem ficar em diferentes posições.*/
+    box-shadow: 5px 5px 10px #DCDCDC; /*Fizemos uam sombra ao redor do container, o 1º valor
+    é o deslocamento horizontal da sombra, o 2° é o deslocamento vertical da sombra, o 3° é o desfoque da sombra e o 4º é a cor da sombra.*/ 
+
+}
+
+.form-img {
+    width: 50vw; /* Aqui definimos a largura em 50% da tela visível*/
+    display: flex; /* Aqui definimos que os elementos do body podem ficar em diferentes posições*/
+    justify-content: center; /* Aqui estamos alinhando horizontalmente no centro os elementos*/
+    align-items: center; /* Aqui estamos alinhando verticalmente no centro os elementos*/
+    background-color: #006400; /* Aqui definimos a cor de fundo verde*/
+    padding: 16px; /* Aqui definimos uma margem interna de todos os lados de 16px*/
+
+}
+
+.form-img img{
+    width: 450px; /*Aqui definimos a largura em 450px.*/
+    height: 450px; /*Aqui definimos a altura em 450px.*/
+
+}
+
+.form {
+    width: 50vw; /*Aqui definimos a largura em 50% da tela visível.*/
+    display: flex; /*Aqui definimos que os elementos internos podem mudar de posição.*/
+    justify-content: center;/*Alinhamento horizontal no centro.*/
+    align-items: center;/*Alinhamento vertical no centro.*/
+    flex-direction: column;/*Definimos a direção dos elementos para colunas.*/
+    background-color: #FFFFFF; /*Fundo na cor branco.*/
+    padding: 50px; /*Margem interna de 50px de todos os lados.*/
+
+}
+
+.form-header{
+    margin-top: 15px;/*Margem superior externa de 15px.*/
+    display: flex;/*Definimos que os elementos internos podem mudar de posição.*/
+    justify-content: space-between; /*Alinhamento horizontal no centro.*/
+}
+
+.login-button {
+    display: flex; /*Definimos que os elementos internos podem mudar de posição.*/
+    align-items: center; /*Alinhamento verticl no centro.*/
+
+
+}
+
+.login-button button {
+    border: none; /* Tirmaos a borda do botão*/
+    background-color: #006400; /* Mudamos a cor do botão para verde*/
+    font-weight: bold; /* Fonte em negrito*/
+    color: #FFFFFF; /* Cor da fonte branco*/
+    padding: 8px 16px; /* Margem interna superior e inferior de 8px e esquerda e direita de 16px.*/
+    border-radius: 5px;/* Arrendondamos as quinas do botão*/
+    cursor: pointer;/* Definimos o tipo do curso que aparecerá quando passarmos o mouse no botão.*/
+
+
+}.login-button button:hover{
+    background-color: #087408;/* aqui mudamos a cor do botão quando o mouse passar por cima dele.*/
+
+}
+
+.input-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 16px 0;
+}
+
+.input-box { 
+    display: flex;/*Definimos que os elementos internos podem mudar de posição.*/
+    flex-direction: column;/*Definimos a direção dos elementos para colunas.*/
+
+}
+
+.input-box input {
+    margin: 10px 0;/*Margem externa superior e inferior de 10px e esquerda e direita de 0.*/ 
+    padding: 13px 19px;/*Margem interna superior e inferior dee 13px e esuqerda e direita de 19px.*/
+    border: none;/*Sem borda.*/ 
+    border-radius: 10px;/*Arredondamento das quinas das caixas de texto.*/ 
+    box-shadow: 2px 2px 6px #D3D3D3;/*Sombreamento ao redor das caixas.*/ 
+}
+
+.input-box input:focus-visible {
+    outline: 2px solid #5B7CC2; /* Aqui estamos mudando a cor da linha ao redor das caixas de entrada de texto 
+    para azul*/
+
+}
+
+.input-box input:hover {
+    background-color: #F5F5F5;/* Aqui estamos mudando a cor do fundo das caixas de entrada de texto para cinza quando
+    o mouse passar por cima*/
+
+}
+
+.input-box label, gender-title h6 {
+    font-size: 11px; /*Aqui estamos padronizando o tamanho da fonte das descrições das caixas de texto e de texto
+    e do título "gênero" para 11px*/
+    font-weight: bold; /*Negrito*/
+    color:#000000; /*Preto*/
+
+}
+
+.input-box input::placeholder {
+    color: #DCDCDC;
+}
+.gender-group{
+    display: flex; /*Aqui vamos estilizar a div que contém o grupo de divs do conjunto de bolinhas de marcação e a descrição dos gêneros.*/
+    justify-content: space-between; /*Vamos alinhar as opções horizontalmente com um espaço entre elas.*/
+    padding: 0 8px; /*Margem interna superior e inferior de 0 e esquerda e direita de 8px.*/
+}
+
+.gender-input {
+    display: flex; /*Aqui estamos estilizando a div individual de cada conjunto de bolinha e descrição. Definimos que os elementos podem mudar de posição.*/
+    align-items: center; /*Alinhamento vertical no entro.*/
+
+}
+
+.gender-input input {
+    margin-right: 6px; /*Aqui estamos estilizando as bolinhas de marcação. Margem externa direita de 6px.*/
+
+}
+
+.gender-input label {
+    font-size: 11px; /*Aqui estamos estilizando a descrição das bolinhas de marcação para o tamanho de 11px.*/
+    font-weight: bold; /*Negrito*/
+    color: #000000; /*Preto*/
+}
+
+.register-button button {
+    width: 35vw; /*Largura do botão de 35% da tela visível.*/
+    margin-top: 20px; /*Margem interna superior de 20px.*/
+    margin-bottom: 30px;/*Margem interna externa inferior de 30px.*/
+    border: none; /*Sem bordas*/
+    background-color: #006400; /*Cor verde*/
+    font-size: 15px; /*Tamanho do texto do botão de 15px.*/
+    font-weight: bold; /*Negrito*/
+    color: #FFFFFF; /*Texto branco*/
+    padding: 10px; /*Margem interna de 10px para todos os lados.*/
+    border-radius: 5px; /*Cantos arredondados em 5px.*/
+    cursor: pointer;/*Mudamos o cursos do mouse quando ele passar pelo botão.*/
+
+}
+
+.register-button button:hover{
+    background-color: #087408; /*Mudamos a cor do botão quando o mouse passar por cima para uma cor mais clara.*/
+}
